@@ -1,0 +1,7 @@
+.promptcoach
+_docs
+.vscode
+.DS_Store
+# 提示教練：學習歷程只交給老師，不上傳 GitHub
+.promptcoach/
+*_學習歷程.zip
