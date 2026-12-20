@@ -7,9 +7,10 @@ title: H5P × p5.js 萬用專案：任何 H5P 題型都能接　作業筆記
 # H5P × p5.js 萬用專案：任何 H5P 題型都能接　作業筆記
 
 :::info
-🌐 **作品網站（可直接執行）**：https://magicdice.github.io/20261216/
-📦 **程式碼壓縮檔下載**：https://magicdice.github.io/20261216/%E7%B9%B3%E4%BA%A4/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261221/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261221_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
-💻 **GitHub 原始碼**：https://github.com/magicdice/20261216
+🌐 **作品網站（可直接執行）**：https://magicdice.github.io/h5p-p5-any/
+📦 **程式碼壓縮檔下載**：https://magicdice.github.io/h5p-p5-any/%E7%B9%B3%E4%BA%A4/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261221/H5P%E8%90%AC%E7%94%A8%E5%B0%88%E6%A1%88_20261221_%E7%A8%8B%E5%BC%8F%E7%A2%BC.zip
+💻 **GitHub 原始碼**：https://github.com/magicdice/h5p-p5-any
+📝 **HackMD 筆記**：https://hackmd.io/@deepblue-wu/B1ey_9B-7g
 :::
 
 ## 詢問AI_1
@@ -313,7 +314,7 @@ const H5PBridge = (() => {
 
 ## 作業檢核清單
 
-> 完成 7 / 10 項（打包時間：2026/12/21 01:54:00）
+> 完成 7 / 10 項（打包時間：2026/12/21 02:00:56）
 
 - [x] 有詢問 AI 的筆記紀錄（3 段）
 - [x] 驗收條件全部通過（5 / 5）
